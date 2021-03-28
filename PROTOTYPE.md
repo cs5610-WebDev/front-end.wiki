@@ -4,6 +4,9 @@ This web application is intended to help Anime(Japanese animation) lovers to:
 - View animie information
 - Manage Anime collections: keep track of animes that you are watching, watched, or plan to watch
 
+## Heroku Link:
+[KissAnime](https://kissanime-frontend.herokuapp.com/)
+
 ## About our API:
 
 Our project would use [Kitsu](https://hummingbird-me.github.io/api-docs/#tag/Anime) as the external API.
