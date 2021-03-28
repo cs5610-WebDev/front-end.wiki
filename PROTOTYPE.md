@@ -1,3 +1,9 @@
+## About our Project:
+This web application is intended to help Anime(Japanese animation) lovers to:
+- Discover new anime releases
+- View animie information
+- Manage Anime collections: keep track of animes that you are watching, watched or plan to watch
+
 ## About our API:
 
 [Kitsu](https://hummingbird-me.github.io/api-docs/#tag/Anime)
