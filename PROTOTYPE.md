@@ -7,12 +7,19 @@ This web application is intended to help Anime(Japanese animation) lovers to:
 ## About our API:
 
 Our project would use [Kitsu](https://hummingbird-me.github.io/api-docs/#tag/Anime) as the external API.
-Kitsu is a modern anime discovery platform that helps people track the anime you're watching, discover new anime and socialize with other fans. Kitsu has its own database.
+Kitsu is a modern anime discovery platform that helps people track the anime you're watching, discover new anime and socialize with other fans. Kitsu has its own database. 
 
 ## Search criteria
 
+The user can enter any characters in the search box. The [Kitsu](https://hummingbird-me.github.io/api-docs/#tag/Anime) API would use users' input to query the database and return the result. If there are some matches in the database, our project would show the results. If not, nothing would be shown.
 
 ## Summary results
+
+The result would show a couple of things:
+- The title of the anime.
+- The poster image of the anime.
+- The average rating of this anime.
+- The description (and source) of this anime.
 
 ## Example
 
